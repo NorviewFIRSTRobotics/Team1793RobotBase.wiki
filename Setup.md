@@ -6,18 +6,18 @@
     - Just stick with all the default preference (I suggest picking the Darcula dark mode ;) )
  3. Setup IDEA Java SDK:
     - Open Configure -> Project Defaults -> Project Structure
-    ![Image](https://imgur.com/xCo4e6C)
+    ![Image](https://i.imgur.com/xCo4e6C.png)
     - Select an SDK - Choose the first value in the dropdown menu (if none exist create one to a valid java path.)
-    ![Image](https://imgur.com/POOkYir)
+    ![Image](https://i.imgur.com/POOkYir.png)
  4. Import the Robot Base Project:
     - Go to Check out from Version Control  
-    ![Image]( https://imgur.com/lv82Flh)  
+    ![Image]( https://i.imgur.com/lv82Flh.png)  
     - Click Github and login into your account  
-    ![Image](https://imgur.com/44MjPlK)  
+    ![Image](https://i.imgur.com/44MjPlK.png)  
     - Set the Git Repository URL to `https://github.com/NorviewFIRSTRobotics/Team1793RobotBase/` and choose your preferred directory.  
-    ![Image](https://imgur.com/8RRdtRt)  
+    ![Image](https://i.mgur.com/8RRdtRt.png)  
     - Make sure to import the project as a **Gradle** module, confirm any other dialogs.
-    ![Image](https://imgur.com/rH20vIB)
+    ![Image](https://i.imgur.com/rH20vIB.png)
     - Open the settings.gradle file and change `rootProject.name = 'RobotBase'` to `rootProject.name = 'a different name'`
  4. Ready for Development. 
 
