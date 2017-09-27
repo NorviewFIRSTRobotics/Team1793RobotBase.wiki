@@ -19,6 +19,6 @@
     - Make sure to import the project as a **Gradle** module, confirm any other dialogs.
     ![Image](https://i.imgur.com/rH20vIB.png)
     - Open the settings.gradle file and change `rootProject.name = 'RobotBase'` to `rootProject.name = 'a different name'`
- 4. Ready for Development. 
+ 4. Ready for [Development](development). 
 
 
